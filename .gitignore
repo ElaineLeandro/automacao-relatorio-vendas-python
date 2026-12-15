@@ -1,0 +1,17 @@
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache do Python e checkpoints do Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Planilhas e dados locais
+*.xlsx
+*.xls
+*.csv
+*.zip
+
+# Arquivos do sistema
+.DS_Store
